@@ -1,6 +1,6 @@
-# blackboard-stage2
+# Give Your Assistant a Brain
 
-Simple Node.js example that uses `backboard-sdk` to create an assistant, open a thread, and send a message.
+Node example that uses `backboard-sdk` to create an assistant, enable web search for real-time responses, store and manage memory across conversations, and retrieve, update, and delete stored memories.
 
 ## Run
 
